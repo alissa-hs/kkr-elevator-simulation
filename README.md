@@ -54,7 +54,6 @@ Start from [`examples/template.csv`](examples/template.csv) (header only). [`exa
 | --- | --- | --- |
 | `--input CSV` | yes | Requests file |
 | `--elevators N` | yes | Number of elevators (1 or more) |
-| `--floors N` | yes | Floors in the building (2 or more) |
 | `--capacity N` | yes | Most passengers one elevator carries at once (1 or more) |
 | `--dispatcher {nearest,eta}` | no | Dispatch algorithm (default `nearest`) |
 
@@ -87,7 +86,7 @@ Everything below is checked before the simulation starts. All problems are repor
 | `--elevators` ≥ 1, `--floors` ≥ 2, `--capacity` ≥ 1, all four required flags given | `error: capacity must be >= 1, got 0` |
 | `--dispatcher` is `nearest` or `eta` | `invalid choice: 'fastest'` |
 
-Exit codes: `0` success, `2` bad input or settings, `3` the simulation was stopped by the starvation guard (see [Safety nets](#safety-nets)).
+Exit codes: `0` success, `2` bad input or settings, `3` the simulation was stopped by the starvation guard.
 
 ## Output
 
